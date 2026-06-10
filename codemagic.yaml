@@ -4,7 +4,7 @@ workflows:
     integrations:
       app_store_connect: YOUSSEF HAMMANI
     environment:
-      flutter: 3.41.0
+      flutter: stable
       ios_signing:
         provisioning_profiles:
           - provisioning_numberrecallpro
