@@ -9,6 +9,9 @@ abstract final class AppTheme {
   static const Color textMuted = Color(0xFF94A3B8);
   static const Color error = Color(0xFFFF6B6B);
   static const Color success = Color(0xFF51CF66);
+  static const Color reverseAccent = Color(0xFFF4A261);
+  static const Color speedAccent = Color(0xFFFF7A59);
+  static const Color dailyAccent = Color(0xFF7C9CFF);
 
   static ThemeData get dark {
     return ThemeData(

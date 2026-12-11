@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../../controllers/game_controller.dart';
 import '../../models/disk_model.dart';
 import '../../theme/app_theme.dart';
-import '../../controllers/game_controller.dart';
 
 class DiskWidget extends StatelessWidget {
   const DiskWidget({
@@ -10,12 +10,14 @@ class DiskWidget extends StatelessWidget {
     required this.disk,
     required this.showNumber,
     required this.onTap,
+    this.accent = AppTheme.accent,
     this.animationDelay = 0,
   });
 
   final DiskModel disk;
   final bool showNumber;
   final VoidCallback onTap;
+  final Color accent;
   final int animationDelay;
 
   @override
@@ -24,7 +26,7 @@ class DiskWidget extends StatelessWidget {
     final half = diameter / 2;
 
     Color diskColor = AppTheme.surface;
-    Color borderColor = AppTheme.accentSecondary.withValues(alpha: 0.6);
+    Color borderColor = accent.withValues(alpha: 0.55);
 
     if (disk.isWrong) {
       diskColor = AppTheme.error.withValues(alpha: 0.35);

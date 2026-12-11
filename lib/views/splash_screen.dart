@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
-import 'game_screen.dart';
+import 'home_screen.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -32,16 +32,16 @@ class _SplashScreenState extends State<SplashScreen>
       curve: const Interval(0.4, 1, curve: Curves.easeIn),
     );
     _controller.forward();
-    _navigateToGame();
+    _navigateToHome();
   }
 
-  Future<void> _navigateToGame() async {
+  Future<void> _navigateToHome() async {
     await Future<void>.delayed(const Duration(milliseconds: 2200));
     if (!mounted) return;
     await Navigator.of(context).pushReplacement(
       PageRouteBuilder<void>(
         pageBuilder: (context, animation, secondaryAnimation) =>
-            const GameScreen(),
+            const HomeScreen(),
         transitionsBuilder: (context, animation, secondaryAnimation, child) {
           return FadeTransition(opacity: animation, child: child);
         },
